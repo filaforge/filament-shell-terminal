@@ -19,7 +19,7 @@ A powerful Filament plugin that provides a secure web-based terminal interface d
 ### 1. Install via Composer
 
 ```bash
-composer require filaforge/shell-terminal
+composer require filaforge/filament-shell-terminal
 ```
 
 ### 2. Publish & Migrate
